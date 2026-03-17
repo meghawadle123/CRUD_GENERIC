@@ -7,7 +7,7 @@ const updatebtn=document.getElementById("updatebtn");
 const addbtn=document.getElementById("addbtn");
 
 
-const BASE_URL =`https://jsonplaceholder.typicode.com`;
+const BASE_URL =`https://jsonplaceholder.typicode.com/test`
 const POST_URL=`${BASE_URL}/posts`;
 
 
